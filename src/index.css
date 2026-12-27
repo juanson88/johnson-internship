@@ -10,3 +10,103 @@
 @import "./css/styles/style.css";
 @import "./css/colors/scheme-01.css";
 @import "./css/styles/coloring.css";
+
+.slick-slider .slick-prev,
+.slick-slider .slick-next {
+  z-index: 5;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #fff !important;
+  border: solid 1px #dddddd;
+  top: calc(50% + 23px);
+  transition: box-shadow 0.2s ease;
+}
+
+.slick-slider .slick-prev {
+  left: 7px !important;
+}
+
+.slick-slider .slick-next {
+  right: 7px !important;
+}
+
+.slick-slider .slick-prev::before,
+.slick-slider .slick-next::before {
+  content: "" !important;
+  opacity: 1;
+}
+
+.slick-slider .slick-prev::after,
+.slick-slider .slick-next::after {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  color: #000;
+  font-size: 34px;
+  line-height: 1;
+  transform: translate(-50%, -50%);
+  
+}
+
+.slick-slider .slick-prev::after {
+  content: "‹";
+}
+
+.slick-slider .slick-next::after {
+  content: "›";
+}
+
+.slick-slider .slick-prev:hover,
+.slick-slider .slick-next:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+}
+
+.collection-skeleton {
+  position: relative;
+  min-height: 280px;
+  overflow: hidden;
+}
+
+.skeleton-image {
+  height: 200px;
+  background: #e5e7eb;
+  border-radius: 8px;
+}
+
+.skeleton-avatar {
+  width: 48px;
+  height: 48px;
+  margin: -24px auto 12px;
+  position: relative;
+  border: 4px solid #fff;
+  border-radius: 50%;
+  background: #d1d5db;
+}
+
+.skeleton-line {
+  height: 14px;
+  margin: 10px 20px;
+  border-radius: 7px;
+  background: #e5e7eb;
+}
+
+.skeleton-line-short {
+  width: 45%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+@keyframes skeleton-shimmer {
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+.collection-skeleton .skeleton-image,
+.collection-skeleton .skeleton-avatar,
+.collection-skeleton .skeleton-line {
+  background: linear-gradient(90deg, #e5e7eb 25%, #f3f4f6 50%, #e5e7eb 75%);
+  background-size: 200% 100%;
+  animation: skeleton-shimmer 1.4s infinite linear;
+}
