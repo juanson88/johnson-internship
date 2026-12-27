@@ -4768,6 +4768,11 @@ i.font60 {
   margin-left: 30px;
 }
 
+.slick-slide > div {
+  padding: 0 10px;
+}
+
+
 .d-gallery-item {
   overflow: hidden;
   position: relative;
